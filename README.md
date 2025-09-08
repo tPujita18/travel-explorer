@@ -1,6 +1,6 @@
 # 🌴 Travel Destination Explorer
 
-An interactive, colorful website to explore beautiful travel destinations around the world. Built with HTML, CSS, and JavaScript.
+An interactive website to explore beautiful travel destinations around the world. Built with HTML, CSS, and JavaScript.
 
 ## ✨ Features
 
